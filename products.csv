@@ -1,0 +1,7 @@
+product_id,product_name,category,list_price,stock_quantity
+101,Wireless Mouse,Electronics,799.0,500
+102,Mechanical Keyboard,Electronics,2499.0,250
+103,Insulated Bottle,Home & Kitchen,599.0,400
+104,Desk Lamp,Home & Kitchen,1299.0,180
+105,Notebook Pack,Stationery,249.0,1000
+106,USB-C Hub,Electronics,1799.0,200

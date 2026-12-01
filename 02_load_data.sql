@@ -1,0 +1,27 @@
+-- Run after 01_schema.sql, from the repository root.
+-- MySQL Workbench option: Table Data Import Wizard for each CSV is easiest.
+-- If using LOAD DATA LOCAL INFILE, ensure local_infile is enabled in your client/server.
+USE ecommerce_analytics;
+
+-- Alternative CSV import commands (adjust file paths for your machine):
+-- LOAD DATA LOCAL INFILE 'data/customers.csv' INTO TABLE customers
+-- FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
+-- LINES TERMINATED BY '\n' IGNORE 1 LINES
+-- (customer_id, customer_name, city, @signup_date)
+-- SET signup_date = STR_TO_DATE(@signup_date, '%Y-%m-%d');
+--
+-- LOAD DATA LOCAL INFILE 'data/products.csv' INTO TABLE products
+-- FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
+-- LINES TERMINATED BY '\n' IGNORE 1 LINES
+-- (product_id, product_name, category, list_price, stock_quantity);
+--
+-- LOAD DATA LOCAL INFILE 'data/orders.csv' INTO TABLE orders
+-- FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
+-- LINES TERMINATED BY '\n' IGNORE 1 LINES
+-- (order_id, customer_id, @order_date, status, payment_method)
+-- SET order_date = STR_TO_DATE(@order_date, '%Y-%m-%d');
+--
+-- LOAD DATA LOCAL INFILE 'data/order_items.csv' INTO TABLE order_items
+-- FIELDS TERMINATED BY ',' OPTIONALLY ENCLOSED BY '"'
+-- LINES TERMINATED BY '\n' IGNORE 1 LINES
+-- (order_item_id, order_id, product_id, quantity, unit_price, discount_pct);
